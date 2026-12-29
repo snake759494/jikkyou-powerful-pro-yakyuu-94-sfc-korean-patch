@@ -15,7 +15,7 @@
 ## 순서
 1. `cd work/tools`
 2. `python build.py` → `work/out/kor.sfc`의 MD5가 README의 결과 ROM과 같아야 합니다.
-3. 차분 파일: `xdelta3 -e -0 -f -s 원본.sfc out/kor.sfc Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.0.xdelta`
+3. 차분 파일: `xdelta3 -e -0 -f -s 원본.sfc out/kor.sfc Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.1.xdelta`
 
 글꼴 판이나 Pillow 판이 다르면 글자 모양이 조금 달라져 MD5가 다를 수 있습니다.
 

@@ -1,10 +1,10 @@
 {
- "version": "v1.0",
+ "version": "v1.1",
  "date": "2026-12-29",
  "game": "Jikkyou Powerful Pro Yakyuu '94 (Japan) / Super Famicom",
- "asset": "Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.0.xdelta",
- "asset_size": 126139,
- "asset_sha256": "a83bf76fb9186acbf2e13ae1488fffd6eb762f0c443656402a793af5d469c830",
+ "asset": "Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.1.xdelta",
+ "asset_size": 126008,
+ "asset_sha256": "6004a9a4b812f44d74a97214d82ed6dc834e705bed14381f44c6417c801708bc",
  "xdelta_options": "xdelta3 -e -0 (no compression)",
  "source_rom_size": 2097152,
  "source_rom_crc32": "a4374771",
@@ -12,6 +12,6 @@
  "source_rom_sha1": "955b28bde4a64916cf0499a994098d08bcbdd3de",
  "source_rom_sha256": "dfc5f7571c9667f0e5d5bae9f4f74bcf2c951f250d804972cf4277721be83d3b",
  "result_rom_size": 4194304,
- "result_rom_md5": "70575172a78294b6e7ced3e1cd96e95e",
- "result_rom_sha256": "ee0d6daa5894e7e01fb430c51856cc6256d6367807603685763be099ca258dd9"
+ "result_rom_md5": "230a192abeaf8e0daaf12a8d6b812d87",
+ "result_rom_sha256": "6d20cf3518c7cc638f28f94fe0ce6eb630b23764a5caf118cf38dbb3d22b9403"
 }

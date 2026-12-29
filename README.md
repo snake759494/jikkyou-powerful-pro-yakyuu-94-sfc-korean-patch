@@ -12,8 +12,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Jikkyou Powerful Pro Yakyuu '94 (Japan).sfc`**를 준비합니다. 헤더(512바이트)가 없는 2MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath ".\Jikkyou Powerful Pro Yakyuu '94 (Japan).sfc"`
-2. xdeltaUI 같은 도구로 원본에 `Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.0.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Jikkyou Powerful Pro Yakyuu '94 (Japan).sfc" Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.0.xdelta "Jikkyou Powerful Pro Yakyuu '94 (Korean).sfc"`
+2. xdeltaUI 같은 도구로 원본에 `Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Jikkyou Powerful Pro Yakyuu '94 (Japan).sfc" Jikkyou_Powerful_Pro_Yakyuu_94_SFC_KO_v1.1.xdelta "Jikkyou Powerful Pro Yakyuu '94 (Korean).sfc"`
 3. 만들어진 ROM을 슈퍼패미컴 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -23,16 +23,16 @@
 | 원본 ROM MD5 | `899897245590a8f4ec212ecb7d3d6d91` |
 | 원본 ROM SHA-1 | `955b28bde4a64916cf0499a994098d08bcbdd3de` |
 | 원본 ROM SHA-256 | `dfc5f7571c9667f0e5d5bae9f4f74bcf2c951f250d804972cf4277721be83d3b` |
-| xdelta 크기 | 126,139 바이트 |
-| xdelta SHA-256 | `a83bf76fb9186acbf2e13ae1488fffd6eb762f0c443656402a793af5d469c830` |
+| xdelta 크기 | 126,008 바이트 |
+| xdelta SHA-256 | `6004a9a4b812f44d74a97214d82ed6dc834e705bed14381f44c6417c801708bc` |
 | 결과 ROM 크기 | 4,194,304 바이트 |
-| 결과 ROM MD5 | `70575172a78294b6e7ced3e1cd96e95e` |
-| 결과 ROM SHA-256 | `ee0d6daa5894e7e01fb430c51856cc6256d6367807603685763be099ca258dd9` |
+| 결과 ROM MD5 | `230a192abeaf8e0daaf12a8d6b812d87` |
+| 결과 ROM SHA-256 | `6d20cf3518c7cc638f28f94fe0ce6eb630b23764a5caf118cf38dbb3d22b9403` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)**은 쓰지 말고 한글판에서 새로 시작하세요. 이 게임은 배터리 저장이 없고 패스워드로 이어 합니다.
-- 패스워드 글자를 한글로 바꿨습니다. 자판의 자리는 원본과 같지만, 원본에서 받은 패스워드를 옮겨 쓰는 것은 확인하지 않았습니다.
-- 실기·플래시 카트리지에서는 동작을 확인하지 않았습니다.
+- 패스워드 글자를 한글로 바꿨습니다. 자판의 자리는 원본과 같아서, 원본에서 받은 패스워드도 같은 자리의 글자를 고르면 이어 할 수 있습니다.
+- 실기·플래시 카트리지에서는 동작을 확인하지 않았습니다. 대신 실기에 가깝게 만든 bsnes 코어에서 확인했습니다.
 - 한글 글자와 그림을 넣기 위해 ROM 크기가 2MB에서 4MB로 늘어납니다.
 - 이름 칸이 좁아 네 글자가 넘는 선수 이름은 폭이 좁은 글자로 넣었습니다.
 - xdelta는 압축하지 않은 형식(`-0`)입니다(약 126KB).
@@ -55,12 +55,16 @@
 - `VS`, `OPTIONS`, `EXIT`, `NEXT`, `THANK YOU` 등 원래 영어인 글자
 
 ## 검증 범위
-snes9x 코어를 화면 없이 구동해 확인했습니다. 자동 조작 도구와 치트를 함께 썼습니다.
+snes9x 코어와 bsnes 코어(BizHawk)를 구동해 확인했습니다. 자동 조작 도구와 치트를 함께 썼습니다.
 - 시나리오 12개를 **점수를 고쳐** 연속으로 클리어해 엔딩과 스태프롤 끝까지 이어지는 것을 확인했습니다.
 - 미니 페넌트(구단당 1경기 설정)를 **경기를 일찍 끝내는 시험용 롬**으로 진행해 리그 우승, 일본시리즈 우승, 전패 엔딩을 보았습니다. 구단은 네 곳으로 해 보았습니다.
 - 컴퓨터끼리 하는 1이닝 경기를 여러 번 돌리고, 드문 팝업은 강제로 띄워 확인했습니다.
 - 패스워드는 표시된 값을 그대로 입력해 이어지는 것과 틀린 값이 거부되는 것을 확인했습니다.
-- 대주자로 실제 교체하는 화면은 보지 못했고, 9이닝 경기를 정상 플레이로 끝까지 하지는 않았습니다.
+- 원본에서 받은 패스워드(시나리오, 미니 페넌트)를 한글판에 넣어 똑같이 이어지는 것을 확인했습니다.
+- 타임의 대타·대주자·투수교체·수비교체를 실제로 해 보고 원본과 나란히 비교했습니다.
+- 컴퓨터끼리 하는 9이닝 경기를 치트 없이 여러 번 끝까지 돌렸습니다. 연장 10회까지 간 경기도 있습니다.
+- bsnes 코어에서 미니 페넌트 리그 우승, 일본시리즈 우승, 스태프롤까지(시험용 롬 사용) 이어지는 것을 확인했습니다.
+- 메모리를 고치지 않고 **버튼 입력만으로** 미니 페넌트 9이닝 5경기를 모두 치러 엔딩까지 네 번 진행했습니다(성적은 모두 전패). 시나리오 1도 같은 방식으로 클리어했습니다. 우승 엔딩과 나머지 시나리오 클리어는 치트로 확인한 것입니다.
 
 **사람이 정상 플레이로 처음부터 끝까지 깬 것은 아니며, 실기 동작은 확인하지 않았습니다.** 문제를 발견하면 Issues에 알려 주세요. 스크린샷을 함께 올려 주시면 빨리 고칠 수 있습니다.
 
